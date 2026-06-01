@@ -100,7 +100,7 @@ export default function Hero() {
                         <div className="relative w-full h-full rounded-full border-2 border-white/10 bg-neutral-900 overflow-hidden flex items-center justify-center group hover:border-fuchsia-500/50 transition-colors shadow-2xl">
                             {/* Placeholder until user adds image */}
                             <Image
-                                src="/profile1.jfif"
+                                src="/profile1.jpg"
                                 alt="Profile photo"
                                 fill
                                 className="object-cover rounded-full group-hover:scale-105 transition-transform duration-500"
